@@ -1,0 +1,41 @@
+.Container {
+    border: 1px solid black;
+    padding: 5px;
+    height: 140px;
+}
+
+.Header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 12px;
+}
+
+.Red {
+    color: red;
+}
+
+.menu1 {
+    margin-top: 20px;
+}
+
+.menu2 {
+    margin-top: 12px;
+}
+
+.Menu1 a {
+    display: inline-block;
+    background-color: lightblue;
+    color: darkblue;
+    text-decoration: none;
+    padding: 5px 3px;
+    margin-right: 10px;
+}
+
+.Menu2 a {
+    display: inline-block;
+    background-color: lightgreen;
+    color: black;
+    text-decoration: none;
+    padding: 5px 3px;
+    margin-right: 6px;
+}

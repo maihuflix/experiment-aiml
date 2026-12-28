@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  margin: 0;
+}
+
+.card {
+  width: 290px;
+  margin: 10px auto;
+  padding: 8px;
+  background-color: white;
+  border: 1px solid lightgray;
+}
+
+.header {
+  background-color: black;
+  color: gray;
+  text-align: center;
+}
+
+.new-price {
+  color: green;
+  font-weight: bold;
+  font-size: 11px;
+}
+
+.old-price {
+  color: gray;
+  font-size: 9px;
+  text-decoration: line-through;
+}
+
+.image-box {
+  height: 200px;
+  background-color: whitesmoke;
+}
+
+h3 {
+  font-size: 12px;
+}
+
+.description {
+  font-size: 9px;
+  color: gray;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.image-box {
+  height: 200px;
+  background-color: whitesmoke;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
